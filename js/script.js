@@ -8,14 +8,10 @@ let gameOver = false;
 let speed = 1.5;
 
 // sons
-const jumpSound = new Audio('./sounds/jump.mp3');
+const jumpSound = new Audio('/sounds/jump.mp3');
 jumpSound.preload = 'auto';
 
-const gameOverSound = new Audio('./sounds/gameover.mp3');
-
-const backgroundMusic = new Audio('./sounds/background-music.mp3');
-
-
+const gameOverSound = new Audio('/sounds/gameover.mp3');
 
 const jump = () => {
     if (mario.classList.contains('jump') || gameOver) return;
@@ -75,7 +71,7 @@ const loop = setInterval(() => {
         mario.style.animation = 'none';
         mario.style.bottom = `${marioPosition}px`;
 
-        mario.src = './img/game-over.png';
+        mario.src = '/img/game-over.png';
         mario.style.width = '75px';
         mario.style.marginLeft = '50px';
 
